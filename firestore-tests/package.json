@@ -9,7 +9,7 @@
     "test:all": "npm test && npm run test:functions"
   },
   "devDependencies": {
-    "@firebase/rules-unit-testing": "5.0.0",
+    "@firebase/rules-unit-testing": "6.0.0",
     "firebase": "12.9.0"
   }
 }
